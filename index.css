@@ -1,0 +1,21 @@
+/* Basic styles for the whole page */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  padding: 40px 16px;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  color: #1d2a44;
+  background: #eef1f7;
+}
+
+/* Hides text on the screen but keeps it for screen readers */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
